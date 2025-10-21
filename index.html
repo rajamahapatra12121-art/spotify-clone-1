@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">
+                <i class="fab fa-spotify"></i>
+                <span>Spotify</span>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#" class="active"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="#"><i class="fas fa-search"></i> Search</a></li>
+                    <li><a href="#"><i class="fas fa-book"></i> Your Library</a></li>
+                </ul>
+            </nav>
+            <div class="playlists">
+                <h3>PLAYLISTS</h3>
+                <ul>
+                    <li><a href="#"><i class="fas fa-plus-circle"></i> Create Playlist</a></li>
+                    <li><a href="#"><i class="fas fa-heart"></i> Liked Songs</a></li>
+                    <li><a href="#"><i class="fas fa-list"></i> My Playlist #1</a></li>
+                    <li><a href="#"><i class="fas fa-list"></i> My Playlist #2</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-left">
+                    <button class="nav-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="nav-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="header-right">
+                    <button class="profile-btn">
+                        <i class="fas fa-user"></i>
+                        <span>Profile</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Content Area -->
+            <div class="content">
+                <div class="welcome-section">
+                    <h1>Welcome back</h1>
+                    <div class="playlist-grid">
+                        <div class="playlist-card">
+                            <img src="https://via.placeholder.com/200x200/1DB954/ffffff?text=Playlist+1" alt="Playlist 1">
+                            <h3>Today's Top Hits</h3>
+                            <p>Hottest tracks right now</p>
+                        </div>
+                        <div class="playlist-card">
+                            <img src="https://via.placeholder.com/200x200/1DB954/ffffff?text=Playlist+2" alt="Playlist 2">
+                            <h3>RapCaviar</h3>
+                            <p>New music from Drake, Kendrick Lamar and more</p>
+                        </div>
+                        <div class="playlist-card">
+                            <img src="https://via.placeholder.com/200x200/1DB954/ffffff?text=Playlist+3" alt="Playlist 3">
+                            <h3>All Out 2010s</h3>
+                            <p>The biggest songs of the 2010s</p>
+                        </div>
+                        <div class="playlist-card">
+                            <img src="https://via.placeholder.com/200x200/1DB954/ffffff?text=Playlist+4" alt="Playlist 4">
+                            <h3>Rock Classics</h3>
+                            <p>Rock legends & epic songs</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recent-section">
+                    <h2>Recently Played</h2>
+                    <div class="track-list">
+                        <div class="track-item" data-track="1">
+                            <img src="https://via.placeholder.com/60x60/1DB954/ffffff?text=Track" alt="Track">
+                            <div class="track-info">
+                                <h4>Blinding Lights</h4>
+                                <p>The Weeknd</p>
+                            </div>
+                            <div class="track-actions">
+                                <button class="play-btn"><i class="fas fa-play"></i></button>
+                            </div>
+                        </div>
+                        <div class="track-item" data-track="2">
+                            <img src="https://via.placeholder.com/60x60/1DB954/ffffff?text=Track" alt="Track">
+                            <div class="track-info">
+                                <h4>Dance Monkey</h4>
+                                <p>Tones and I</p>
+                            </div>
+                            <div class="track-actions">
+                                <button class="play-btn"><i class="fas fa-play"></i></button>
+                            </div>
+                        </div>
+                        <div class="track-item" data-track="3">
+                            <img src="https://via.placeholder.com/60x60/1DB954/ffffff?text=Track" alt="Track">
+                            <div class="track-info">
+                                <h4>Shape of You</h4>
+                                <p>Ed Sheeran</p>
+                            </div>
+                            <div class="track-actions">
+                                <button class="play-btn"><i class="fas fa-play"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Player -->
+        <div class="player">
+            <div class="player-left">
+                <img src="https://via.placeholder.com/56x56/1DB954/ffffff?text=Now" alt="Now Playing" class="now-playing-img">
+                <div class="track-details">
+                    <h4 class="track-title">Blinding Lights</h4>
+                    <p class="track-artist">The Weeknd</p>
+                </div>
+                <button class="like-btn"><i class="far fa-heart"></i></button>
+            </div>
+            
+            <div class="player-center">
+                <div class="player-controls">
+                    <button class="control-btn"><i class="fas fa-random"></i></button>
+                    <button class="control-btn prev-btn"><i class="fas fa-step-backward"></i></button>
+                    <button class="control-btn play-pause-btn"><i class="fas fa-play"></i></button>
+                    <button class="control-btn next-btn"><i class="fas fa-step-forward"></i></button>
+                    <button class="control-btn"><i class="fas fa-redo"></i></button>
+                </div>
+                <div class="progress-container">
+                    <span class="time current-time">0:00</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <span class="time total-time">3:45</span>
+                </div>
+            </div>
+            
+            <div class="player-right">
+                <button class="control-btn"><i class="fas fa-list"></i></button>
+                <button class="control-btn"><i class="fas fa-volume-up"></i></button>
+                <div class="volume-slider">
+                    <input type="range" min="0" max="100" value="70" class="volume-range">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
